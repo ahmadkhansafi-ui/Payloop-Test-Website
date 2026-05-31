@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Python (build helpers)
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local/temp artifacts
+.tmp/
+*.log

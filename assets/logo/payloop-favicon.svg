@@ -1,0 +1,5 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Payloop">
+  <rect x="0" y="0" width="64" height="64" rx="14" fill="#1E1B33"/>
+  <path d="M 20 50 L 20 24 Q 20 15 31 15 Q 44 15 44 27 Q 44 39 31 39 L 26 39" stroke="#FF6B5B" stroke-width="7" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="31" cy="27" r="4" fill="#37C99A"/>
+</svg>

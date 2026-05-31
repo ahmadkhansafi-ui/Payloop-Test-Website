@@ -1,0 +1,9 @@
+<svg viewBox="0 0 520 140" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Payloop">
+  <g transform="translate(20,18)">
+    <rect x="0" y="0" width="104" height="104" rx="28" fill="#2B2746"/>
+    <path d="M 32 86 L 32 38 Q 32 22 52 22 Q 76 22 76 44 Q 76 66 52 66 L 42 66" stroke="#FF6B5B" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="52" cy="44" r="6.5" fill="#37C99A"/>
+  </g>
+  <text x="146" y="92" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="78" letter-spacing="-3" fill="#FFFFFF">payloop</text>
+  <circle cx="497" cy="86" r="7" fill="#FF6B5B"/>
+</svg>

@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payloop — Payroll, on autopilot.</title>
+  <meta name="description" content="Run payroll, file taxes, onboard hires, and manage benefits — automated by AI you can shape to your team. Built for SMBs who want enterprise tools without the enterprise." />
+
+  <link rel="icon" type="image/svg+xml" href="assets/logo/payloop-favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAV  (sticky, transparent over hero, solid after scroll)
+       ============================================================ -->
+  <header class="nav" id="nav">
+    <div class="container">
+      <a href="index.html" class="nav-logo" aria-label="Payloop home">
+        <!-- primary lockup, inlined so the wordmark uses the loaded display font -->
+        <svg viewBox="0 0 520 140" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <g transform="translate(20,18)">
+            <rect x="0" y="0" width="104" height="104" rx="28" fill="#FFE0DA"/>
+            <path d="M 32 86 L 32 38 Q 32 22 52 22 Q 76 22 76 44 Q 76 66 52 66 L 42 66" stroke="#FF6B5B" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="52" cy="44" r="6.5" fill="#37C99A"/>
+          </g>
+          <text x="146" y="92" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="78" letter-spacing="-3" fill="#1E1B33">payloop</text>
+          <circle cx="497" cy="86" r="7" fill="#FF6B5B"/>
+        </svg>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#" class="nav-link">Why Payloop</a>
+
+        <div class="has-menu">
+          <a href="#" class="nav-link" aria-haspopup="true">Product
+            <svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <div class="menu" role="menu">
+            <a href="product/payroll.html"><span><span class="mi-title">Payroll</span><br><span class="mi-sub">Run it in 90 seconds — or not at all</span></span></a>
+            <a href="product/hr.html"><span><span class="mi-title">HR &amp; Onboarding</span><br><span class="mi-sub">Self-serve onboarding by role</span></span></a>
+            <a href="product/benefits.html"><span><span class="mi-title">Benefits</span><br><span class="mi-sub">Health, 401(k), HSA — no admin fees</span></span></a>
+            <a href="product/time.html"><span><span class="mi-title">Time &amp; Leave</span><br><span class="mi-sub">Timesheets and PTO, synced to pay</span></span></a>
+            <a href="product/ai.html"><span><span class="mi-title">AI workflows <span class="badge-new">New</span></span><br><span class="mi-sub">Your AI ops team, included</span></span></a>
+          </div>
+        </div>
+
+        <div class="has-menu">
+          <a href="#" class="nav-link" aria-haspopup="true">Solutions
+            <svg class="caret" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <div class="menu" role="menu">
+            <a href="solutions/startups.html"><span class="mi-title">Startups</span></a>
+            <a href="solutions/agencies.html"><span class="mi-title">Agencies</span></a>
+            <a href="solutions/healthcare.html"><span class="mi-title">Healthcare</span></a>
+            <a href="solutions/multi-state.html"><span class="mi-title">Multi-state teams</span></a>
+          </div>
+        </div>
+
+        <a href="pricing.html" class="nav-link">Pricing</a>
+        <a href="resources.html" class="nav-link">Resources</a>
+      </nav>
+
+      <div class="nav-cta">
+        <a href="#" class="nav-signin">Sign in</a>
+        <a href="#" class="btn btn-primary">Start free <span class="arrow" aria-hidden="true">→</span></a>
+        <button class="nav-burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- mobile menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#">Why Payloop</a>
+    <a href="product/payroll.html">Payroll</a>
+    <a href="product/hr.html">HR &amp; Onboarding</a>
+    <a href="product/benefits.html">Benefits</a>
+    <a href="product/time.html">Time &amp; Leave</a>
+    <a href="product/ai.html">AI workflows</a>
+    <a href="pricing.html">Pricing</a>
+    <a href="resources.html">Resources</a>
+    <div class="mm-cta">
+      <a href="#" class="btn btn-ghost">Sign in</a>
+      <a href="#" class="btn btn-primary">Start free <span class="arrow" aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
+  <main>
+  <!-- ============================================================
+       S1 — HERO
+       Eyebrow pill · H1 "Payroll, on autopilot." · subline · CTAs
+       · product mock (payroll run draft + inline AI assistant)
+       ============================================================ -->
+  <section class="hero" id="s1">
+    <!-- animated gradient background (ported BackgroundGradientAnimation) — sits behind the hero text -->
+    <svg class="goo-defs" aria-hidden="true" focusable="false" width="0" height="0" style="position:absolute">
+      <defs>
+        <filter id="blurMe">
+          <feGaussianBlur in="SourceGraphic" stdDeviation="10" result="blur" />
+          <feColorMatrix in="blur" mode="matrix" values="1 0 0 0 0  0 1 0 0 0  0 0 1 0 0  0 0 0 18 -8" result="goo" />
+          <feBlend in="SourceGraphic" in2="goo" />
+        </filter>
+      </defs>
+    </svg>
+    <div class="hero-gradients" aria-hidden="true">
+      <div class="gradients-container">
+        <div class="g g-1"></div>
+        <div class="g g-2"></div>
+        <div class="g g-3"></div>
+        <div class="g g-4"></div>
+        <div class="g g-5"></div>
+        <div class="g interactive" id="heroInteractive"></div>
+      </div>
+    </div>
+    <div class="container">
+      <div class="hero-copy">
+        <span class="pill pill-ai"><span class="dot"></span> AI now drafts your payroll</span>
+        <h1 class="h1">Payroll,<br>on autopilot.</h1>
+        <p class="lede">Run payroll, file taxes, onboard hires, and manage benefits — automated by AI you can shape to your team. Built for SMBs who want enterprise tools without the enterprise.</p>
+        <div class="hero-cta">
+          <a href="#" class="btn btn-primary btn-lg">Start free <span class="arrow" aria-hidden="true">→</span></a>
+          <a href="instant-demo.html" class="btn btn-ghost btn-lg">▷ Watch the 2-min demo</a>
+        </div>
+        <div class="hero-trust">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span>4.8/5 from 2,400+ small teams · No credit card to start</span>
+        </div>
+      </div>
+
+      <div class="hero-mock mock-wrap">
+        <span class="pill pill-ai mock-pill"><span class="dot"></span> AI-drafted</span>
+        <div class="mock">
+          <div class="mock-bar">
+            <i></i><i></i><i></i>
+            <span class="mock-title">Payroll · June 1–15 run</span>
+          </div>
+          <div class="mock-body">
+            <div class="mock-h">
+              <div>
+                <div class="mh-title">Payroll run draft</div>
+                <div class="mh-sub">Biweekly · 12 people · ready for review</div>
+              </div>
+              <span class="pill pill-coral" style="font-size:12px"><span class="dot"></span> 2 to review</span>
+            </div>
+
+            <div class="mock-row">
+              <span class="av" style="background:#FF6B5B">JM</span>
+              <span class="nm"><b>Jordan Meyer</b><span>Engineering · Salaried</span></span>
+              <span class="amt">$3,120.00</span>
+            </div>
+            <div class="mock-row">
+              <span class="av" style="background:#37C99A">AO</span>
+              <span class="nm"><b>Amara Okafor</b><span>Design · Salaried</span></span>
+              <span class="amt">$2,884.00</span>
+            </div>
+            <div class="mock-row flag">
+              <span class="av" style="background:#E04E3F">TL</span>
+              <span class="nm"><b>Theo Lang</b><span>Support · Hourly · 3 OT hrs flagged</span></span>
+              <span class="amt">$1,910.50</span>
+            </div>
+
+            <div class="ai-card">
+              <span class="ai-ic" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none"><path d="M12 3l1.8 4.6L18.5 9l-4.7 1.4L12 15l-1.8-4.6L5.5 9l4.7-1.4L12 3z" fill="#fff"/></svg>
+              </span>
+              <div class="ai-tx">
+                <b>Sarah · your AI payroll lead</b>
+                <p>I've calculated everyone's hours and flagged 2 timesheets to review. Approve and I'll file federal, state &amp; local taxes for this cycle.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       S2 — PRESS / AWARD MARQUEE
+       ============================================================ -->
+  <section class="marquee-sec surface-cream" id="s2">
+    <div class="container">
+      <p class="marquee-label">Trusted &amp; recognized by</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <span class="logo-txt">TechCrunch</span>
+          <span class="logo-txt">Forbes</span>
+          <span class="logo-txt">G2 Leader 2026</span>
+          <span class="logo-txt">Product Hunt #1</span>
+          <span class="logo-txt">CNBC Disruptor 50</span>
+          <!-- duplicate set for seamless scroll -->
+          <span class="logo-txt" aria-hidden="true">TechCrunch</span>
+          <span class="logo-txt" aria-hidden="true">Forbes</span>
+          <span class="logo-txt" aria-hidden="true">G2 Leader 2026</span>
+          <span class="logo-txt" aria-hidden="true">Product Hunt #1</span>
+          <span class="logo-txt" aria-hidden="true">CNBC Disruptor 50</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       S3 — FEATURE 1: PAYROLL  (media left, copy right)
+       ============================================================ -->
+  <section class="section-pad surface-cream" id="s3">
+    <div class="container">
+      <div class="feature reverse">
+        <div class="feat-media">
+          <div class="media-frame media-coral">
+            <span class="pill pill-ai media-overlay-pill"><span class="dot"></span> AI-drafted</span>
+            <div class="inner-card">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="mock-title">Run summary</span></div>
+              <div class="mini-table">
+                <div class="mt-head"><span>EMPLOYEE</span><span>NET PAY</span></div>
+                <div class="mt-row"><span class="lhs"><span class="sq" style="background:#FFE0DA"></span><b>Jordan Meyer</b></span><span class="mono">$3,120.00</span></div>
+                <div class="mt-row"><span class="lhs"><span class="sq" style="background:#D6F5E8"></span><b>Amara Okafor</b></span><span class="mono">$2,884.00</span></div>
+                <div class="mt-row"><span class="lhs"><span class="sq" style="background:#F1EFF6"></span><b>Theo Lang</b></span><span class="mono">$1,910.50</span></div>
+                <div class="mt-row"><span class="lhs"><span class="sq" style="background:#FFE0DA"></span><b>Priya Shankar</b></span><span class="mono">$4,050.00</span></div>
+              </div>
+              <div class="mini-foot">
+                <span class="lbl">Taxes filed automatically · Fed + CA + SF</span>
+                <span class="tot">$48,210</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="feat-copy">
+          <span class="eyebrow">Payroll</span>
+          <h2 class="h2">Run payroll in 90 seconds. Or don't run it at all — let AI do it.</h2>
+          <p class="lede">Payloop calculates hours, syncs timesheets, applies your custom comp rules, and drafts every payroll run. You review, you approve, done. Federal, state, and local taxes filed automatically — every cycle.</p>
+          <ul class="checks">
+            <li><span class="ck"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5l2.5 2.5L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Unlimited payroll runs</li>
+            <li><span class="ck"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5l2.5 2.5L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> All 50 states + DC</li>
+            <li><span class="ck"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5l2.5 2.5L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Direct deposit, paper, or instant pay</li>
+            <li><span class="ck"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5l2.5 2.5L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> AI tax-credit scanner included</li>
+          </ul>
+          <a href="product/payroll.html" class="arrow-link">See payroll <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       S4 — FEATURE 2: AI WORKFLOWS  (copy left, media right) · WEDGE
+       ============================================================ -->
+  <section class="section-pad surface-sand" id="s4">
+    <div class="container">
+      <div class="feature">
+        <div class="feat-copy">
+          <span class="eyebrow">AI workflows · Payloop's wedge</span>
+          <h2 class="h2">Your AI ops team, included.</h2>
+          <p class="lede">Meet your AI payroll lead, HR coordinator, and benefits advisor — they read your handbook, draft your runs, answer your team's questions, and flag risks before they cost you. You stay in control; they handle the typing.</p>
+          <div class="ai-mini-row">
+            <div class="ai-mini"><span class="em" aria-hidden="true">🧮</span><b>Payroll AI</b><p>Drafts every cycle. Flags anomalies before you pay.</p></div>
+            <div class="ai-mini"><span class="em" aria-hidden="true">📚</span><b>HR AI</b><p>Answers handbook questions right in your team's Slack.</p></div>
+            <div class="ai-mini"><span class="em" aria-hidden="true">🛡️</span><b>Compliance AI</b><p>Watches filing deadlines, classification risk, missing I-9s.</p></div>
+          </div>
+          <a href="product/ai.html" class="arrow-link" style="margin-top:26px">Explore Payloop AI <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="feat-media">
+          <div class="media-frame media-mint">
+            <div class="inner-card">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="mock-title">#ask-hr</span></div>
+              <div class="chat">
+                <div class="bubble them"><span class="who">Maya · 2:14 PM</span>How much PTO do I have left after my Hawaii trip?</div>
+                <div class="bubble me"><span class="who" style="color:rgba(255,255,255,.8)">Payloop HR AI</span>You'll have <b>6 days</b> left after your Aug 4–8 trip (5 days). Your policy resets Jan 1, and unused days don't roll over — want me to remind you in December?</div>
+                <div class="bubble them"><span class="who">Maya · 2:15 PM</span>Yes please 🙏</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       S5 — FEATURE 3: HR & ONBOARDING  (media left)
+       ============================================================ -->
+  <section class="section-pad surface-cream" id="s5">
+    <div class="container">
+      <div class="feature reverse">
+        <div class="feat-media">
+          <div class="media-frame media-sand">
+            <div class="inner-card">
+              <div class="mock-bar"><i></i><i></i><i></i><span class="mock-title">Onboarding · Alex Rivera</span></div>
+              <div class="mini-table">
+                <div class="mt-row"><span class="lhs"><span class="ck" style="position:static"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5l2.5 2.5L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Offer letter signed</b></span><span class="mono" style="color:var(--mint-700)">Done</span></div>
+                <div class="mt-row"><span class="lhs"><span class="ck" style="position:static"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5l2.5 2.5L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><b>Banking + direct deposit</b></span><span class="mono" style="color:var(--mint-700)">Done</span></div>
+                <div class="mt-row"><span class="lhs"><span class="sq" style="background:#FFE0DA"></span><b>I-9 verification</b></span><span class="mono" style="color:var(--coral-700)">In review</span></div>
+                <div class="mt-row"><span class="lhs"><span class="sq" style="background:#F1EFF6"></span><b>Benefits enrollment</b></span><span class="mono">Pending</span></div>
+              </div>
+              <div class="mini-foot">
+                <span class="lbl">Manager pinged · starts Mon, 9:00 AM</span>
+                <span class="pill pill-ai" style="font-size:11px"><span class="dot"></span> 75% complete</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="feat-copy">
+          <span class="eyebrow">HR &amp; Onboarding</span>
+          <h2 class="h2">Onboard a new hire in the time it takes to get coffee.</h2>
+          <p class="lede">Custom onboarding flows by role and location. New hires self-serve their docs, banking, and benefits. Payloop auto-generates offer letters, requests I-9 verification, and pings their manager when they're ready for day one.</p>
+          <a href="product/hr.html" class="arrow-link">See onboarding <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       S6 — FEATURE 4: BENEFITS  (copy left, photo right)
+       ============================================================ -->
+  <section class="section-pad surface-sand" id="s6">
+    <div class="container">
+      <div class="feature">
+        <div class="feat-copy">
+          <span class="eyebrow">Benefits</span>
+          <h2 class="h2">Affordable benefits, brokered by us.</h2>
+          <p class="lede">Health, dental, vision, 401(k), commuter, HSA, FSA — all in one dashboard, all synced to payroll. Bring your broker or use ours. Either way, no admin fees.</p>
+          <ul class="checks">
+            <li><span class="ck"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5l2.5 2.5L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Medical, dental &amp; vision from top carriers</li>
+            <li><span class="ck"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5l2.5 2.5L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> 401(k), HSA, FSA &amp; commuter accounts</li>
+            <li><span class="ck"><svg viewBox="0 0 12 12" fill="none"><path d="M2 6.5l2.5 2.5L10 3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span> Deductions sync to payroll automatically</li>
+          </ul>
+          <a href="product/benefits.html" class="arrow-link">See benefits <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <div class="feat-media">
+          <!-- warm lifestyle photo placeholder per rule 9 -->
+          <div class="media-frame media-coral" style="min-height:340px; display:flex; align-items:center; justify-content:center;" role="img" aria-label="Photo placeholder — small team at work">
+            <div style="text-align:center; color:var(--coral-700);">
+              <div style="font-size:46px;" aria-hidden="true">🧑‍🤝‍🧑</div>
+              <p class="mono" style="font-size:12.5px; margin-top:10px; opacity:.8;">lifestyle photo · cream-toned</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       S7 — CUSTOMER PULL-QUOTE
+       ============================================================ -->
+  <section class="section-pad surface-cream" id="s7">
+    <div class="container">
+      <div class="pullquote">
+        <div class="qmark" aria-hidden="true">“</div>
+        <blockquote>We replaced Gusto, Lattice, and three Slack bots with Payloop. Our 35-person team now spends about 2 hours a month on HR ops, total.</blockquote>
+        <div class="author">
+          <span class="ph" aria-hidden="true">PS</span>
+          <div class="meta">
+            <b>Priya Shankar</b>
+            <span>COO, Northstar Robotics · <a href="customers.html" class="arrow-link" style="font-size:13.5px">Read full story →</a></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       S8 — "BUT WAIT, THERE'S MORE" CHIP GRID (3x2)
+       ============================================================ -->
+  <section class="section-pad surface-sand" id="s8">
+    <div class="container">
+      <div class="sec-head center">
+        <span class="eyebrow">And a whole lot more</span>
+        <h2 class="h2">Everything else your team needs.</h2>
+      </div>
+      <div class="chip-grid">
+        <a href="product/time.html" class="chip-tile"><span class="ct-name">Time &amp; Leave</span><span class="ct-arrow" aria-hidden="true">→</span></a>
+        <a href="#" class="chip-tile"><span class="ct-name">Talent reviews</span><span class="ct-arrow" aria-hidden="true">→</span></a>
+        <a href="#" class="chip-tile"><span class="ct-name">Insights &amp; reporting</span><span class="ct-arrow" aria-hidden="true">→</span></a>
+        <a href="#" class="chip-tile"><span class="ct-name">Remote &amp; global pay</span><span class="ct-arrow" aria-hidden="true">→</span></a>
+        <a href="#" class="chip-tile"><span class="ct-name">R&amp;D tax credits</span><span class="ct-arrow" aria-hidden="true">→</span></a>
+        <a href="#" class="chip-tile"><span class="ct-name">Integrations</span><span class="ct-arrow" aria-hidden="true">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       S9 — STAT BAR (plum, 3-up)
+       ============================================================ -->
+  <section class="section-pad surface-plum" id="s9">
+    <div class="container">
+      <div class="stat-grid">
+        <div class="stat"><div class="num">94%</div><div class="lbl">of customers recommend Payloop</div></div>
+        <div class="stat"><div class="num">180 hrs/yr</div><div class="lbl">saved on payroll &amp; compliance, on average</div></div>
+        <div class="stat"><div class="num">4.8/5</div><div class="lbl">stars from 2,400+ reviews</div></div>
+      </div>
+      <p class="stat-cap">Survey of 612 Payloop customers, March 2026.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       S10 — PRICING TEASE
+       ============================================================ -->
+  <section class="section-pad surface-cream" id="s10">
+    <div class="container">
+      <div class="price-tease">
+        <span class="eyebrow">Pricing</span>
+        <h2 class="h2" style="margin:12px 0">Find a plan that fits your team.</h2>
+        <p class="lede">Plans from $35/mo. No long-term contracts. Cancel anytime.</p>
+        <div style="margin-top:28px"><a href="pricing.html" class="btn btn-primary btn-lg">Compare plans <span class="arrow" aria-hidden="true">→</span></a></div>
+        <div class="plan-pills">
+          <span class="plan-pill">Starter</span>
+          <span class="plan-pill">Plus</span>
+          <span class="plan-pill">Premium</span>
+          <span class="plan-pill">Solo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       S11 — GET STARTED IN 3 STEPS
+       ============================================================ -->
+  <section class="section-pad surface-sand" id="s11">
+    <div class="container">
+      <div class="sec-head center">
+        <span class="eyebrow">Get started</span>
+        <h2 class="h2">Up and running in three steps.</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><div class="n">1</div><h3 class="h3">Create your account.</h3><p>Free, takes about 60 seconds. No credit card.</p></div>
+        <div class="step"><div class="n">2</div><h3 class="h3">Add your team.</h3><p>Import them, or let everyone self-onboard.</p></div>
+        <div class="step"><div class="n">3</div><h3 class="h3">Run your first payroll.</h3><p>AI drafts it; you review and approve.</p></div>
+      </div>
+      <div style="text-align:center; margin-top:36px"><a href="#" class="btn btn-primary btn-lg">Start free <span class="arrow" aria-hidden="true">→</span></a></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       S12 — "QUESTIONS? MEET ANSWERS." HELP TILES (2x2)
+       ============================================================ -->
+  <section class="section-pad surface-cream" id="s12">
+    <div class="container">
+      <div class="sec-head center">
+        <span class="eyebrow">Support</span>
+        <h2 class="h2">Questions? Meet answers.</h2>
+      </div>
+      <div class="help-grid">
+        <a href="compare/gusto.html" class="help-tile">
+          <span class="ic" aria-hidden="true">🔍</span>
+          <div><h3 class="h3">Compare Payloop</h3><p>How we stack up vs Gusto, Rippling, and ADP.</p><span class="arrow-link">See comparisons <span class="arrow" aria-hidden="true">→</span></span></div>
+        </a>
+        <a href="resources.html" class="help-tile">
+          <span class="ic" aria-hidden="true">📖</span>
+          <div><h3 class="h3">Help center</h3><p>Searchable docs, guides, and setup walkthroughs.</p><span class="arrow-link">Browse docs <span class="arrow" aria-hidden="true">→</span></span></div>
+        </a>
+        <a href="#" class="help-tile">
+          <span class="ic" aria-hidden="true">📞</span>
+          <div><h3 class="h3">Talk to a human</h3><p>(888) PAYLOOP · Mon–Fri, 6am–6pm PT.</p><span class="arrow-link">Call us <span class="arrow" aria-hidden="true">→</span></span></div>
+        </a>
+        <a href="instant-demo.html" class="help-tile">
+          <span class="ic" aria-hidden="true">💬</span>
+          <div><h3 class="h3">Watch the demo</h3><p>A 2-minute walkthrough of Payloop in action.</p><span class="arrow-link">Play demo <span class="arrow" aria-hidden="true">→</span></span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- final CTA strip before footer -->
+  <section class="section-pad surface-plum cta-strip" id="cta">
+    <div class="container">
+      <span class="pill pill-ai" style="margin-bottom:18px"><span class="dot"></span> Trusted by 2,400+ small teams</span>
+      <h2 class="h2">Put the boring half of your company on autopilot.</h2>
+      <p class="lede">Payroll, HR, benefits, and AI workflows — in one bill, shaped to your team.</p>
+      <div class="btns">
+        <a href="#" class="btn btn-primary btn-lg">Start free <span class="arrow" aria-hidden="true">→</span></a>
+        <a href="instant-demo.html" class="btn btn-ghost btn-lg">Watch the 2-min demo</a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <!-- ============================================================
+       S13 — FOOTER  (plum, multi-column, mobile accordions)
+       ============================================================ -->
+  <footer class="footer" id="s13">
+    <div class="container">
+      <div class="footer-cols">
+        <div class="footer-brand">
+          <svg class="f-logo" viewBox="0 0 520 140" xmlns="http://www.w3.org/2000/svg" aria-label="Payloop">
+            <g transform="translate(20,18)">
+              <rect x="1" y="1" width="102" height="102" rx="27" fill="none" stroke="#FFFFFF" stroke-width="2" opacity="0.25"/>
+              <path d="M 32 86 L 32 38 Q 32 22 52 22 Q 76 22 76 44 Q 76 66 52 66 L 42 66" stroke="#FFFFFF" stroke-width="14" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="52" cy="44" r="6.5" fill="#FFFFFF"/>
+            </g>
+            <text x="146" y="92" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="78" letter-spacing="-3" fill="#FFFFFF">payloop</text>
+            <circle cx="497" cy="86" r="7" fill="#FFFFFF"/>
+          </svg>
+          <p>Payroll, HR, and benefits — automated end-to-end, customizable end-to-end. Built for small teams.</p>
+        </div>
+
+        <div class="footer-col">
+          <button class="acc-btn"><h4>Product</h4></button>
+          <ul>
+            <li><a href="product/payroll.html">Payroll</a></li>
+            <li><a href="product/hr.html">HR &amp; Onboarding</a></li>
+            <li><a href="product/benefits.html">Benefits</a></li>
+            <li><a href="product/time.html">Time &amp; Leave</a></li>
+            <li><a href="product/ai.html">AI workflows</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <button class="acc-btn"><h4>Solutions</h4></button>
+          <ul>
+            <li><a href="solutions/startups.html">Startups</a></li>
+            <li><a href="solutions/agencies.html">Agencies</a></li>
+            <li><a href="solutions/healthcare.html">Healthcare</a></li>
+            <li><a href="solutions/multi-state.html">Multi-state teams</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <button class="acc-btn"><h4>Compare</h4></button>
+          <ul>
+            <li><a href="compare/gusto.html">vs Gusto</a></li>
+            <li><a href="#">vs Rippling</a></li>
+            <li><a href="#">vs ADP</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <button class="acc-btn"><h4>Company</h4></button>
+          <ul>
+            <li><a href="customers.html">Customers</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy &amp; Terms</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="copy">© 2026 Payloop, Inc. All rights reserved.</span>
+        <div class="footer-social">
+          <a href="#" aria-label="Payloop on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.2 2H21l-6.5 7.4L22 22h-6.3l-4.5-5.9L5.9 22H3l7-8L2 2h6.5l4 5.4L18.2 2zm-1.1 18h1.7L7 3.8H5.2L17.1 20z"/></svg></a>
+          <a href="#" aria-label="Payloop on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5A2.5 2.5 0 1 0 5 8.5a2.5 2.5 0 0 0-.02-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.3c0-1.26-.02-2.9-1.77-2.9-1.77 0-2.04 1.38-2.04 2.8V21h-4z"/></svg></a>
+          <a href="#" aria-label="Payloop on YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 12s0-3.2-.4-4.7a3 3 0 0 0-2.1-2.1C18.9 4.8 12 4.8 12 4.8s-6.9 0-8.5.4A3 3 0 0 0 1.4 7.3C1 8.8 1 12 1 12s0 3.2.4 4.7a3 3 0 0 0 2.1 2.1c1.6.4 8.5.4 8.5.4s6.9 0 8.5-.4a3 3 0 0 0 2.1-2.1C23 15.2 23 12 23 12zM9.8 15.3V8.7l5.7 3.3-5.7 3.3z"/></svg></a>
+          <a href="#" aria-label="Payloop on Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.9.07 1.2.06 1.8.26 2.2.43.56.22.96.48 1.38.9.42.42.68.82.9 1.38.17.4.37 1 .43 2.2.07 1.3.07 1.7.07 4.9s0 3.6-.07 4.9c-.06 1.2-.26 1.8-.43 2.2a3.7 3.7 0 0 1-.9 1.38c-.42.42-.82.68-1.38.9-.4.17-1 .37-2.2.43-1.3.07-1.7.07-4.9.07s-3.6 0-4.9-.07c-1.2-.06-1.8-.26-2.2-.43a3.7 3.7 0 0 1-1.38-.9 3.7 3.7 0 0 1-.9-1.38c-.17-.4-.37-1-.43-2.2C2.2 15.6 2.2 15.2 2.2 12s0-3.6.07-4.9c.06-1.2.26-1.8.43-2.2.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.4-.17 1-.37 2.2-.43C8.4 2.2 8.8 2.2 12 2.2zm0 1.8c-3.1 0-3.5 0-4.7.07-1.1.05-1.7.24-2.1.4-.5.2-.9.44-1.3.84-.4.4-.64.8-.84 1.3-.16.4-.35 1-.4 2.1C2.6 9.5 2.6 9.9 2.6 13s0 3.5.06 4.7c.05 1.1.24 1.7.4 2.1.2.5.44.9.84 1.3.4.4.8.64 1.3.84.4.16 1 .35 2.1.4 1.2.06 1.6.07 4.7.07s3.5 0 4.7-.07c1.1-.05 1.7-.24 2.1-.4.5-.2.9-.44 1.3-.84.4-.4.64-.8.84-1.3.16-.4.35-1 .4-2.1.06-1.2.07-1.6.07-4.7s0-3.5-.07-4.7c-.05-1.1-.24-1.7-.4-2.1a3.5 3.5 0 0 0-.84-1.3 3.5 3.5 0 0 0-1.3-.84c-.4-.16-1-.35-2.1-.4-1.2-.06-1.6-.07-4.7-.07zm0 3.06A4.94 4.94 0 1 1 12 17a4.94 4.94 0 0 1 0-9.88zm0 1.8a3.14 3.14 0 1 0 0 6.28 3.14 3.14 0 0 0 0-6.28zm5.13-.86a1.15 1.15 0 1 1-2.3 0 1.15 1.15 0 0 1 2.3 0z"/></svg></a>
+        </div>
+        <span class="copy">English (US)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
